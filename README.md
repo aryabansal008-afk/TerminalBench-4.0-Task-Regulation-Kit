@@ -14,16 +14,16 @@ The numbered folders follow the lifecycle. The PDF’s rules are stated once, in
 6. [13-packaging/ARCHIVE-MEMBERSHIP.md](13-packaging/ARCHIVE-MEMBERSHIP.md) — what is inside the submission ZIP.
 7. [17-conversation-flow/START-FRESH.md](17-conversation-flow/START-FRESH.md) — how to start a task in a new conversation, stage by stage, including a folder coverage table.
 8. [17-conversation-flow/BUILD-ZIP.md](17-conversation-flow/BUILD-ZIP.md) — how to turn a completed tree into a ZIP, including a folder coverage table.
-9. [17-conversation-flow/TRACEABILITY.md](17-conversation-flow/TRACEABILITY.md) — requirement prefix to guidance file, checkpoint, artifact and evidence.
+9. [17-conversation-flow/TRACEABILITY.md](17-conversation-flow/TRACEABILITY.md) - requirement prefix to guidance file, checkpoint, artifact and evidence.
 
 ## Lifecycle
 
 | Folder | Responsibility |
 | --- | --- |
-| `00-source/` | Inventory, interpretation, the register, conflicts, unavailable documents, platform rule catalog, historical previous-PDF values. |
+| `00-source/` | Inventory, interpretation, the register, conflicts, unavailable documents, platform rule catalog, historical previous PDF values. |
 | `01-taxonomy-and-batch/` | Categories, subcategories and batch distribution. |
 | `02-ideation/` | The agent explores the full taxonomy, compares candidates, and records the category, subcategory, language and task. It does not ask the user. |
-| `03-difficulty-and-horizon/` | Genuine complexity, Stage 2 predicates (≤ 4 of 8; median > 35), and separate records for proposed targets, local measurements, and platform verdicts. |
+| `03-difficulty-and-horizon/` | Genuine complexity, Stage 2 predicates (≤ 4 of 8; median > 35), and separate records for proposed targets, local measurements and platform verdicts. |
 | `04-proposal/` | Fields, length, review, grant, frozen scope. |
 | `05-instruction/` | The agent-facing contract and the timeout suffix. |
 | `06-harbor-task/` | Layout, metadata, resources, timeouts. |
