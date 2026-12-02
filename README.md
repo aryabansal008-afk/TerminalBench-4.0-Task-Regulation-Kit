@@ -1,6 +1,6 @@
 # TerminalBench-4.0-Task-Regulation-Kit
 
-Reusable system for designing, building, validating and packaging Terminal-Bench 4 tasks. It encodes `Thanos | Guidelines | Onboarding SOP v3.0`. This folder does not contain a benchmark task.
+Reusable system for designing, building, validating and packaging Terminal Bench 4 tasks. It encodes `Thanos | Guidelines | Onboarding SOP v3.0`. This folder does not contain a benchmark task.
 
 The numbered folders follow the lifecycle. The PDF’s rules are stated once, in the file the requirements register points at. Other files cite that file. A paragraph marked Practice is an engineering recommendation. It does not add a source requirement and it does not decide an unresolved conflict.
 
@@ -22,7 +22,7 @@ The numbered folders follow the lifecycle. The PDF’s rules are stated once, in
 | --- | --- |
 | `00-source/` | Inventory, interpretation, the register, conflicts, unavailable documents, platform rule catalog, historical previous PDF values. |
 | `01-taxonomy-and-batch/` | Categories, subcategories and batch distribution. |
-| `02-ideation/` | The agent explores the full taxonomy, compares candidates, and records the category, subcategory, language and task. It does not ask the user. |
+| `02-ideation/` | The agent explores the full taxonomy, compares candidates and records the category, subcategory, language and task. It does not ask the user. |
 | `03-difficulty-and-horizon/` | Genuine complexity, Stage 2 predicates (≤ 4 of 8; median > 35), and separate records for proposed targets, local measurements and platform verdicts. |
 | `04-proposal/` | Fields, length, review, grant, frozen scope. |
 | `05-instruction/` | The agent-facing contract and the timeout suffix. |
@@ -44,7 +44,7 @@ The numbered folders follow the lifecycle. The PDF’s rules are stated once, in
 | Folder | Class | In the ZIP |
 | --- | --- | --- |
 | `material/agent-visible/` | Instruction, task README, `task.toml`, agent image | Yes |
-| `material/verifier-and-solution/` | `solution/` and `tests/` | Yes, and not inside the agent image |
+| `material/verifier-and-solution/` | `solution/` and `tests/` | Yes and not inside the agent image |
 | `material/private-authoring/` | Proposal skeleton, decision log, compliance report | No |
 | `tools/` | Local preflight and packaging | No |
 
