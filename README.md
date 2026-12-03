@@ -50,4 +50,4 @@ The numbered folders follow the lifecycle. The PDF’s rules are stated once, in
 
 Assemble each task at `tasks/<slug>/`. Keep that task’s evidence at `evidence/<slug>/`. Write a finished ZIP to `tasks/<slug>.zip`, beside the tree, not inside it. `tools/check_task.py` and `tools/package_task.py` read the assembled tree. They do not replace Harbor or the platform.
 
-No document outside the PDF was used to settle a rule. Names the PDF cites and does not contain are in `00-source/UNAVAILABLE-SOURCES.md`.
+No document outside the PDF was used to settle a rule. 
